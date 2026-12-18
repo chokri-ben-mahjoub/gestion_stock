@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Thème : variables HSL (sans "hsl()") pour pouvoir utiliser l'opacité Tailwind. */
+@layer base {
+  :root {
+    --background: 220 25% 97%;
+    --foreground: 224 30% 12%;
+    --card: 0 0% 100%;
+    --muted: 220 20% 94%;
+    --muted-foreground: 220 10% 42%;
+    --border: 220 16% 89%;
+    --input: 220 16% 84%;
+    --ring: 168 76% 36%;
+    --primary: 168 76% 32%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 168 76% 32%;
+    --destructive: 0 72% 51%;
+    --success: 152 60% 36%;
+    --warning: 38 92% 46%;
+    --sidebar: 226 38% 11%;
+    --shadow: 224 40% 10%;
+  }
+  * { @apply border-border; }
+  html, body, #root { height: 100%; }
+  body { @apply bg-background text-foreground font-sans antialiased; font-size: 15px; }
+  .tnum { font-variant-numeric: tabular-nums; }
+}
